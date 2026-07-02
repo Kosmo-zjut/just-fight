@@ -37,6 +37,7 @@ var was_dodging := false
 @onready var attack_marker: Marker2D = $AttackMarker
 
 func _ready() -> void:
+	y_sort_enabled = true
 	_apply_character_data()
 	health = max_health
 	if use_sprite_art and sprite.sprite_frames != null and sprite.sprite_frames.get_frame_count("idle") > 0:
@@ -103,6 +104,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	global_position.x = clampf(global_position.x, -arena_half_extents.x, arena_half_extents.x)
 	global_position.y = clampf(global_position.y, -arena_half_extents.y, arena_half_extents.y)
+	z_index = int(global_position.y)
 
 	attack_marker.position = Vector2(facing_sign * 44.0, 0.0)
 	_update_visual_facing()

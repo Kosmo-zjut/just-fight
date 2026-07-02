@@ -53,6 +53,7 @@ func _ready() -> void:
 	if is_instance_valid(DebugLogger):
 		DebugLogger.log("Main scene _ready() - game starting")
 	rng.randomize()
+	y_sort_enabled = true
 
 	# 初始化角色（默认：杰夫）
 	_init_character()
@@ -89,12 +90,18 @@ func _process(delta: float) -> void:
 
 
 func _draw() -> void:
-	draw_rect(Rect2(Vector2(-640, -360), Vector2(1280, 720)), Color(0.09, 0.1, 0.13), true)
-	for x in range(-640, 641, 32):
-		draw_line(Vector2(x, -360), Vector2(x, 360), Color(0.14, 0.15, 0.18), 1.0)
-	for y in range(-360, 361, 32):
-		draw_line(Vector2(-640, y), Vector2(640, y), Color(0.14, 0.15, 0.18), 1.0)
-	draw_rect(Rect2(Vector2(-640, -360), Vector2(1280, 720)), Color(0.7, 0.76, 0.9), false, 4.0)
+	var arena_rect := Rect2(Vector2(-640, -360), Vector2(1280, 720))
+	draw_rect(arena_rect, Color(0.08, 0.095, 0.105), true)
+
+	for y in range(-360, 361, 48):
+		var shade := Color(0.1, 0.12, 0.13, 0.38)
+		draw_line(Vector2(-640, y), Vector2(640, y + 160), shade, 1.0)
+		draw_line(Vector2(-640, y + 160), Vector2(640, y), shade, 1.0)
+
+	for y in range(-330, 331, 80):
+		draw_line(Vector2(-610, y), Vector2(610, y), Color(0.16, 0.18, 0.18, 0.45), 1.0)
+
+	draw_rect(arena_rect, Color(0.62, 0.7, 0.72), false, 4.0)
 
 
 func _init_character() -> void:

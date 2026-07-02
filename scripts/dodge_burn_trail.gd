@@ -15,6 +15,7 @@ var _burn_timer: SceneTreeTimer
 func setup(source_character_id: String, pos: Vector2, direction: Vector2) -> void:
 	global_position = pos
 	rotation = direction.angle()
+	z_index = int(pos.y) - 4
 	_burn_source = DamageSourceRes.burn(source_character_id)
 	_burn_timer = get_tree().create_timer(LIFETIME)
 	_burn_timer.timeout.connect(_fade_out)

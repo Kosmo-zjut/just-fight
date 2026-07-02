@@ -38,6 +38,7 @@ func setup(origin: Vector2, direction: Vector2, attack_damage: int, radius: floa
 	visual.scale.x *= sign(attack_direction.x)
 
 	global_position = origin
+	z_index = int(origin.y) - 2
 
 
 func _ready() -> void:

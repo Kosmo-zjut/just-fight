@@ -30,6 +30,9 @@ var _state := State.CHASE
 
 @onready var sprite: Polygon2D = $Body
 
+func _ready() -> void:
+	y_sort_enabled = true
+
 
 func setup(enemy_kind: String, player: Node2D, wave_time: float, elite := false) -> void:
 	target = player
@@ -108,6 +111,7 @@ func _physics_process(delta: float) -> void:
 	if abs(velocity.x) > 1.0:
 		sprite.scale.x = abs(sprite.scale.x) * sign(velocity.x)
 	move_and_slide()
+	z_index = int(global_position.y)
 
 
 func _enter_attack() -> void:

@@ -47,7 +47,13 @@ collision_layer = 1
 collision_mask = 5
 script = ExtResource("1_player")
 
+[node name="Shadow" type="Polygon2D" parent="."]
+position = Vector2(0, 11)
+color = Color(0, 0, 0, 0.32)
+polygon = PackedVector2Array(-17, 0, -12, -4, 0, -6, 12, -4, 17, 0, 12, 4, 0, 6, -12, 4)
+
 [node name="Body" type="Polygon2D" parent="."]
+position = Vector2(0, -6)
 color = Color(0.2, 0.85, 1, 1)
 polygon = PackedVector2Array(22, 0, -14, -16, -8, 0, -14, 16)
 
