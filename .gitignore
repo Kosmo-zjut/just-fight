@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local run logs
+*.log
+godot_*output*.txt
+godot_errors.txt
+godot_out.txt
+right_poll.txt
+
+# Tool/runtime caches
+__pycache__/
+*.py[cod]
+.meow_art/

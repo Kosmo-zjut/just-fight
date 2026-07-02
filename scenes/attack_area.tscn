@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/attack_area.gd" id="1_attack"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_attack"]
+radius = 58.0
+
+[node name="AttackArea" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_attack")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(22, 0)
+shape = SubResource("CircleShape2D_attack")
+
+[node name="Visual" type="Polygon2D" parent="."]
+position = Vector2(22, 0)
+color = Color(0.95, 0.92, 0.42, 0.5)
+polygon = PackedVector2Array(48, 0, 33.9411, 33.9411, 0, 48, -12, 32, 16, 0, -12, -32, 0, -48, 33.9411, -33.9411)

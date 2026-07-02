@@ -1,0 +1,2137 @@
+﻿{
+  "templates": [
+    {
+      "template_name": "16_9",
+      "display_name": "General 16:9 Pixel Grid",
+      "description": "Middle 16:9 2K pixel reference grid using two style references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "16:9",
+        "middle",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "middle",
+        "resolution": "2K",
+        "aspect_ratio": "16:9",
+        "temperature": 0.0,
+        "canvas_mode": "wide_16_9",
+        "canvas_size": [
+          2752,
+          1536
+        ],
+        "layout_canvases": [
+          [
+            2752,
+            1536
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 6,
+        "stage1_pixel_size": [
+          6,
+          6
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/16_9.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/16_9.png?v=20260509-nobg-r2",
+      "output_size_px": 256
+    },
+    {
+      "template_name": "3_4",
+      "display_name": "General 3:4 Pixel Grid",
+      "description": "Middle 3:4 2K pixel reference grid using two portrait references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "3:4",
+        "portrait",
+        "middle",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "128-256",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "middle",
+        "resolution": "2K",
+        "aspect_ratio": "3:4",
+        "temperature": 0.0,
+        "canvas_mode": "portrait_3_4",
+        "canvas_size": [
+          1792,
+          2400
+        ],
+        "layout_canvases": [
+          [
+            1792,
+            2400
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 6,
+        "stage1_pixel_size": [
+          6,
+          6
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/3_4.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/3_4.png?v=20260509-nobg-r2",
+      "output_size_px": 256
+    },
+    {
+      "template_name": "4_3",
+      "display_name": "General 4:3 Pixel Grid",
+      "description": "Middle 4:3 2K pixel reference grid using two wide references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "4:3",
+        "landscape",
+        "middle",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "128-256",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "middle",
+        "resolution": "2K",
+        "aspect_ratio": "4:3",
+        "temperature": 0.0,
+        "canvas_mode": "landscape_4_3",
+        "canvas_size": [
+          2400,
+          1792
+        ],
+        "layout_canvases": [
+          [
+            2400,
+            1792
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 6,
+        "stage1_pixel_size": [
+          6,
+          6
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/4_3.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/4_3.png?v=20260509-nobg-r2",
+      "output_size_px": 256
+    },
+    {
+      "template_name": "9_16",
+      "display_name": "General 9:16 Pixel Grid",
+      "description": "Middle 9:16 2K pixel reference grid using two portrait references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "9:16",
+        "portrait",
+        "middle",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "128-256",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "middle",
+        "resolution": "2K",
+        "aspect_ratio": "9:16",
+        "temperature": 0.0,
+        "canvas_mode": "portrait_9_16",
+        "canvas_size": [
+          1536,
+          2752
+        ],
+        "layout_canvases": [
+          [
+            1536,
+            2752
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 6,
+        "stage1_pixel_size": [
+          6,
+          6
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/9_16.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/9_16.png?v=20260509-nobg-r2",
+      "output_size_px": 256
+    },
+    {
+      "template_name": "animal",
+      "display_name": "精致Q版像素动物",
+      "description": "采用紧凑的像素点阵和清晰的深色轮廓，结合精致的Q版比例和温柔的像素技法，生动地描绘出各种动物可爱、萌趣的神态",
+      "labels": [
+        "pixel",
+        "animal"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/animal.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/animal.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "animal5x5",
+      "display_name": "5x5 像素动物",
+      "description": "同风格的像素动物,用于5x5生成",
+      "labels": [
+        "pixel",
+        "animal",
+        "sprite-pack",
+        "beta"
+      ],
+      "workflow_id": "pixel_gen_grid_5x5",
+      "agent_type": "sprite-packs",
+      "is_beta": true,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 15,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/animal5x5.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/animal5x5.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "animal_2",
+      "display_name": "低分辨率像素动物",
+      "description": "采用低分辨率的像素美术，以可爱的Q版形象呈现各种动物伙伴，有清晰的轮廓和鲜明的有限调色板。",
+      "labels": [
+        "pixel",
+        "animal"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/animal_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/animal_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "boss标志",
+      "display_name": "反派boss徽章",
+      "description": "具有清晰的轮廓和高对比度色彩的像素风格，可以用于创建具有威胁性的反派BOSS标识。",
+      "labels": [
+        "pixel",
+        "badge",
+        "boss"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/boss%E6%A0%87%E5%BF%97.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/boss%E6%A0%87%E5%BF%97.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "cat",
+      "display_name": "奶油治愈系像素猫咪",
+      "description": "以低分辨率像素为基础，采用柔和的暖色调和奶油色，可以生成一系列呆萌的像素小猫。",
+      "labels": [
+        "pixel",
+        "animal",
+        "cat"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/cat.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/cat.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "cat_2",
+      "display_name": "精致Q版像素猫咪",
+      "description": "通过清晰的轮廓线和柔和的阴影，可以精准捕捉并还原各类猫咪温馨、治愈的可爱瞬间。",
+      "labels": [
+        "pixel",
+        "animal",
+        "cat"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/cat_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/cat_2.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "cat_3",
+      "display_name": "极简像素猫咪",
+      "description": "以最精简的像素点勾勒猫咪的主体轮廓与核心特征，展现出极简并且自带呆萌感的视觉风格。",
+      "labels": [
+        "pixel",
+        "animal",
+        "cat"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/cat_3.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/cat_3.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "cat_4",
+      "display_name": "简约像素猫咪",
+      "description": "有简约的色块和清晰的轮廓，相较于极简像素猫咪更多的保留猫咪多样化的角色特征，可以生动的呈现各类可爱、具有辨识度的猫咪角色形象。",
+      "labels": [
+        "pixel",
+        "animal",
+        "cat"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/cat_4.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/cat_4.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "dog",
+      "display_name": "精致Q版像素小狗",
+      "description": "采用受限的调色板、清晰的硬边描边，展现了一系列表情生动、特征鲜明、形态软萌的可爱小狗形象。",
+      "labels": [
+        "pixel",
+        "animal",
+        "dog"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/dog.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/dog.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "dog_2",
+      "display_name": "低分辨率像素小狗",
+      "description": "通过清晰的轮廓与明快的色块，可以生成一系列极简但有辨识度的可爱小狗。",
+      "labels": [
+        "pixel",
+        "animal",
+        "dog"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/dog_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/dog_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "food",
+      "display_name": "精致Q版像素美食",
+      "description": "通过巧妙的像素放置和色块组合，用简约的方式模拟复杂的食材质感，色块鲜艳明快，构图简洁有力，充满童趣和生机。",
+      "labels": [
+        "pixel",
+        "food"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/food.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/food.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "large_16_9",
+      "display_name": "Large 16:9 Pixel Grid",
+      "description": "Large 16:9 2K pixel reference grid using two wide references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "16:9",
+        "large",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "large",
+        "resolution": "2K",
+        "aspect_ratio": "16:9",
+        "temperature": 0.0,
+        "canvas_mode": "wide_16_9",
+        "canvas_size": [
+          2752,
+          1536
+        ],
+        "layout_canvases": [
+          [
+            2752,
+            1536
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/large_16_9.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/large_16_9.png?v=20260509-nobg-r2",
+      "output_size_px": 512
+    },
+    {
+      "template_name": "large_3_4",
+      "display_name": "Large 3:4 Pixel Grid",
+      "description": "Large 3:4 2K pixel reference grid using two portrait references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "3:4",
+        "portrait",
+        "large",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "large",
+        "resolution": "2K",
+        "aspect_ratio": "3:4",
+        "temperature": 0.0,
+        "canvas_mode": "portrait_3_4",
+        "canvas_size": [
+          1792,
+          2400
+        ],
+        "layout_canvases": [
+          [
+            1792,
+            2400
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/large_3_4.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/large_3_4.png?v=20260509-nobg-r2",
+      "output_size_px": 512
+    },
+    {
+      "template_name": "large_4_3",
+      "display_name": "Large 4:3 Pixel Grid",
+      "description": "Large 4:3 2K pixel reference grid using two wide references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "4:3",
+        "landscape",
+        "large",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "large",
+        "resolution": "2K",
+        "aspect_ratio": "4:3",
+        "temperature": 0.0,
+        "canvas_mode": "landscape_4_3",
+        "canvas_size": [
+          2400,
+          1792
+        ],
+        "layout_canvases": [
+          [
+            2400,
+            1792
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/large_4_3.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/large_4_3.png?v=20260509-nobg-r2",
+      "output_size_px": 512
+    },
+    {
+      "template_name": "large_9_16",
+      "display_name": "Large 9:16 Pixel Grid",
+      "description": "Large 9:16 2K pixel reference grid using two portrait references and two generation slots.",
+      "labels": [
+        "pixel",
+        "general",
+        "9:16",
+        "portrait",
+        "large",
+        "2K"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "size": "large",
+        "resolution": "2K",
+        "aspect_ratio": "9:16",
+        "temperature": 0.0,
+        "canvas_mode": "portrait_9_16",
+        "canvas_size": [
+          1536,
+          2752
+        ],
+        "layout_canvases": [
+          [
+            1536,
+            2752
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ]
+      },
+      "supported_config_keys": [
+        "size",
+        "grid_size",
+        "target_count",
+        "remove_bg_method",
+        "aspect_ratio"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/large_9_16.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/large_9_16.png?v=20260509-nobg-r2",
+      "output_size_px": 512
+    },
+    {
+      "template_name": "large_portrait",
+      "display_name": "Large Portrait",
+      "description": "2K large portrait pixel template for polished fantasy characters and full-body character portraits, with crisp silhouettes, ornate costume detail, rich colors, and refined pixel-art rendering.",
+      "labels": [
+        "pixel",
+        "character",
+        "portrait",
+        "large"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "128-256",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "2K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0,
+        "layout_canvases": [
+          [
+            2048,
+            2048
+          ],
+          [
+            2528,
+            1696
+          ],
+          [
+            1696,
+            2528
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_pixel_size": [
+          4,
+          4
+        ]
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units",
+        "stage1_pixel_size"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/hd_portrait.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/hd_portrait.png?v=20260509-nobg-r2",
+      "output_size_px": 256
+    },
+    {
+      "template_name": "monster",
+      "display_name": "复古高精度像素怪物",
+      "description": "暗黑奇幻风格，色彩对比强烈，营造出一种厚重并且具有史诗感的视觉氛围。",
+      "labels": [
+        "pixel",
+        "character",
+        "monster"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/monster.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/monster.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/monster__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/monster__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/monster__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/monster__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "object",
+      "display_name": "精致像素道具",
+      "description": "采用经典的低分辨率像素网格，每个物品外部都带有清晰的深色硬边描边，通过干净的纯色块拼接和极简的明暗交界线，可以精准地刻画出物体特征。",
+      "labels": [
+        "pixel",
+        "object"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/object.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/object.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "object_2",
+      "display_name": "低分辨率像素道具",
+      "description": "采用极简尺寸的像素画布，摒弃复杂细节，仅保留物品最具代表性的物理形态和色彩符号。",
+      "labels": [
+        "pixel",
+        "object"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/object_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/object_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "pixel_char_1",
+      "display_name": "高精度奇幻复古像素人物",
+      "description": "角色拥有干净、锐利的深色边缘轮廓，调色板丰富且鲜艳，不再受限于早期的硬件色彩限制。可以生成经典奇幻主题的高分辨率像素人物。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_1.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_1.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_1__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_1__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_1__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_1__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_10",
+      "display_name": "精致童话像素人物",
+      "description": "相比基础的像素画，该风格采用了更高的像素密度，在角色面部加入更细腻的五官表达和丰富的细节，整体色调偏向自然、温润的低饱和度色彩，具有独特的艺术气息。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_10.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_10.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_10__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_10__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_10__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_10__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_2",
+      "display_name": "Q版奇幻像素人物",
+      "description": "采用精致复古的点阵艺术，专为奇幻角色而设计，拥有清晰的像素定义，足够精致，能够捕捉复杂的人物特征。人物设计比例可爱，易于识别。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_2.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_2__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_2__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_2__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_2__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_3",
+      "display_name": "国风高精细复古像素人物",
+      "description": "人物的轮廓清晰，使用了干净、精确的像素线条，拥有丰富且饱和的调色板，符合中国古代的色彩美学。融入传统装饰图案，使整组作品散发着浓厚的历史沉淀感和东方古典韵味。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_3.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_3.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_3__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_3__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_3__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_3__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_4",
+      "display_name": "Q版国风像素人物",
+      "description": "物设计采用二头身的Q版比例，突出人物的可爱与稚气，极具亲和力。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_4.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_4.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_4__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_4__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_4__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_4__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_5",
+      "display_name": "温馨绘本像素人物",
+      "description": "角色由清晰可见的方形像素块构成，呈现出独特的颗粒感。色彩饱和度适中，不过于刺眼，给人以温暖、舒适的感觉。可以通过简单的线条和表情，传达出纯真、快乐和宁静的情感。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_5.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_5.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_5__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_5__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_5__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_5__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_6",
+      "display_name": "治愈系可爱像素人物",
+      "description": "采用适中的像素密度，在保持清晰像素颗粒感的同时，能够细腻地刻画角色。色彩整体偏向高明度、低饱和度的粉嫩色系，营造出一种如棉花糖般轻盈、梦幻且毫无攻击性的视觉体验。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_6.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_6.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_6__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_6__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_6__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_6__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_7",
+      "display_name": "无面孔幻想像素人物",
+      "description": "所有人类角色的面部都被抹去，呈现为纯色或非常简单的肤色色块，没有五官。具有极强的匿名感和神秘感，引导观众关注角色的整体形象、姿态、服装和职业特征，而不是特定的个性。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_7.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_7.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_7__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_7__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_7__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_7__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_8",
+      "display_name": "低分辨率中世纪像素人物",
+      "description": "每个角色都拥有非常厚实且闭合的黑色像素外轮廓。色彩应用遵循古典幻想游戏的逻辑，使用高对比度的原色组合赋予了画面干净、利落的视觉质感。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_8.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_8.png?v=20260509-nobg-r2",
+      "output_size_px": 64,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_8__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_8__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_8__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_8__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "pixel_char_9",
+      "display_name": "极简童话像素人物",
+      "description": "采用较低的像素分辨率，角色结构被简化为最基础的几何形状，赋予角色一种现代插画的洗练感。",
+      "labels": [
+        "pixel",
+        "character"
+      ],
+      "workflow_id": "pixel_gen_grid_2x2",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 2,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "direction",
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": true,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_9.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/pixel_char_9.png?v=20260509-nobg-r2",
+      "output_size_px": 128,
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "default_direction": "front",
+      "direction_image_urls": {
+        "front": "https://media.meowa.ai/public/templates/gsc/pixel_char_9__front.png?v=20260509-nobg-r2",
+        "left": "https://media.meowa.ai/public/templates/gsc/pixel_char_9__left.png?v=20260509-nobg-r2",
+        "right": "https://media.meowa.ai/public/templates/gsc/pixel_char_9__right.png?v=20260509-nobg-r2",
+        "back": "https://media.meowa.ai/public/templates/gsc/pixel_char_9__back.png?v=20260509-nobg-r2"
+      }
+    },
+    {
+      "template_name": "template5x5",
+      "display_name": "5x5 通用像素模板",
+      "description": "通用的 5x5 像素参考模板",
+      "labels": [
+        "pixel",
+        "template",
+        "sprite-pack",
+        "beta"
+      ],
+      "workflow_id": "pixel_gen_grid_5x5",
+      "agent_type": "sprite-packs",
+      "is_beta": true,
+      "developer_only": false,
+      "output_size": "64-128",
+      "default_params": {
+        "target_count": 15,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/template5x5.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/template5x5.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "template8x8",
+      "display_name": "16px Pixel Icon Pack",
+      "description": "16px icon sprite pack template using the 8x8 reference workflow.",
+      "labels": [
+        "pixel",
+        "template",
+        "sprite-pack",
+        "beta"
+      ],
+      "workflow_id": "pixel_gen_grid_8x8",
+      "agent_type": "sprite-packs",
+      "is_beta": true,
+      "developer_only": false,
+      "output_size": "16",
+      "default_params": {
+        "target_count": 36,
+        "remove_bg_method": "pixel",
+        "prompt_optimization_mode": "lightweight",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "prompt_optimization_mode",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/16px_icon_8x8.png?v=20260623-4x4",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/16px_icon_8x8.png?v=20260623-4x4",
+      "output_size_px": 16
+    },
+    {
+      "template_name": "weapon",
+      "display_name": "精致像素武器",
+      "description": "通过清晰、准确的像素点呈现出干净、分块、没有平滑过渡的质感。每个像素都各司其职，共同勾勒出兵器的复杂结构、蚀刻铭文和魔法能量光影，赋予图像一种独特的数字手工艺感。",
+      "labels": [
+        "pixel",
+        "weapon"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/weapon.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/weapon.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "weapon_2",
+      "display_name": "低分辨率像素武器",
+      "description": "较低的分辨率和有限的调色板，能够精确地放置每一个像素，从而创造出清晰且极具辨识度的武器和道具图标。",
+      "labels": [
+        "pixel",
+        "weapon"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/weapon_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/weapon_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "wuxia_character_5x5",
+      "display_name": "武侠像素小人",
+      "description": "32px 武侠风格像素小人素材包,基于 5x5 模板生成 15 个同风格角色。",
+      "labels": [
+        "pixel",
+        "character",
+        "sprite-pack",
+        "wuxia",
+        "beta"
+      ],
+      "workflow_id": "pixel_gen_grid_5x5",
+      "agent_type": "sprite-packs",
+      "is_beta": true,
+      "developer_only": false,
+      "output_size": "32",
+      "default_params": {
+        "target_count": 15,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/wuxia_character_5x5.png?v=20260623-3x3",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/wuxia_character_5x5.png?v=20260623-3x3",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "xlarge_1_2",
+      "display_name": "Xlarge 1:2 Pixel Grid Fusion",
+      "description": "Xlarge 1:2 output from a 1:1 2K fusion canvas with one merged side reference image.",
+      "labels": [
+        "pixel",
+        "general",
+        "1:2",
+        "portrait",
+        "xlarge",
+        "2K",
+        "grid-fusion"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 1,
+        "remove_bg_method": "pixel",
+        "size": "xlarge",
+        "resolution": "2K",
+        "aspect_ratio": "1:1",
+        "output_aspect_ratio": "1:2",
+        "temperature": 0.0,
+        "canvas_mode": "xlarge_1_2_grid_fusion",
+        "canvas_size": [
+          2048,
+          2048
+        ],
+        "layout_canvases": [
+          [
+            2048,
+            2048
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ],
+        "fusion_target_bbox": [
+          0,
+          0,
+          1024,
+          2048
+        ],
+        "fusion_reference_bbox": [
+          1024,
+          0,
+          2048,
+          2048
+        ],
+        "fusion_divider": "vertical"
+      },
+      "supported_config_keys": [
+        "size",
+        "remove_bg_method",
+        "generation_provider",
+        "aspect_ratio",
+        "grid_size",
+        "target_count"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_1_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_1_2.png?v=20260509-nobg-r2",
+      "output_size_px": 512
+    },
+    {
+      "template_name": "xlarge_2_1",
+      "display_name": "Xlarge 2:1 Pixel Grid Fusion",
+      "description": "Xlarge 2:1 output from a 1:1 2K fusion canvas with one merged bottom reference image.",
+      "labels": [
+        "pixel",
+        "general",
+        "2:1",
+        "landscape",
+        "xlarge",
+        "2K",
+        "grid-fusion"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 1,
+        "remove_bg_method": "pixel",
+        "size": "xlarge",
+        "resolution": "2K",
+        "aspect_ratio": "1:1",
+        "output_aspect_ratio": "2:1",
+        "temperature": 0.0,
+        "canvas_mode": "xlarge_2_1_grid_fusion",
+        "canvas_size": [
+          2048,
+          2048
+        ],
+        "layout_canvases": [
+          [
+            2048,
+            2048
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ],
+        "fusion_target_bbox": [
+          0,
+          0,
+          2048,
+          1024
+        ],
+        "fusion_reference_bbox": [
+          0,
+          1024,
+          2048,
+          2048
+        ],
+        "fusion_divider": "horizontal"
+      },
+      "supported_config_keys": [
+        "size",
+        "remove_bg_method",
+        "generation_provider",
+        "aspect_ratio",
+        "grid_size",
+        "target_count"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_2_1.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_2_1.png?v=20260509-nobg-r2",
+      "output_size_px": 512
+    },
+    {
+      "template_name": "xlarge_2_3",
+      "display_name": "Xlarge 2:3 Pixel Grid Fusion",
+      "description": "Xlarge 2:3 output from a 4:3 2K fusion canvas with one merged side reference image.",
+      "labels": [
+        "pixel",
+        "general",
+        "2:3",
+        "portrait",
+        "xlarge",
+        "2K",
+        "grid-fusion"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 1,
+        "remove_bg_method": "pixel",
+        "size": "xlarge",
+        "resolution": "2K",
+        "aspect_ratio": "4:3",
+        "output_aspect_ratio": "2:3",
+        "temperature": 0.0,
+        "canvas_mode": "xlarge_2_3_grid_fusion",
+        "canvas_size": [
+          2400,
+          1792
+        ],
+        "layout_canvases": [
+          [
+            2400,
+            1792
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ],
+        "fusion_target_bbox": [
+          0,
+          0,
+          1200,
+          1792
+        ],
+        "fusion_reference_bbox": [
+          1200,
+          0,
+          2400,
+          1792
+        ],
+        "fusion_divider": "vertical"
+      },
+      "supported_config_keys": [
+        "size",
+        "remove_bg_method",
+        "aspect_ratio",
+        "grid_size",
+        "target_count"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_2_3.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_2_3.png?v=20260509-nobg-r2",
+      "output_size_px": 2048
+    },
+    {
+      "template_name": "xlarge_3_2",
+      "display_name": "Xlarge 3:2 Pixel Grid Fusion",
+      "description": "Xlarge 3:2 output from a 3:4 2K fusion canvas with one merged bottom reference image.",
+      "labels": [
+        "pixel",
+        "general",
+        "3:2",
+        "landscape",
+        "xlarge",
+        "2K",
+        "grid-fusion"
+      ],
+      "workflow_id": "pixel_gen_general",
+      "agent_type": "perfect-pixel",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "256+",
+      "default_params": {
+        "grid_size": 2,
+        "target_count": 1,
+        "remove_bg_method": "pixel",
+        "size": "xlarge",
+        "resolution": "2K",
+        "aspect_ratio": "3:4",
+        "output_aspect_ratio": "3:2",
+        "temperature": 0.0,
+        "canvas_mode": "xlarge_3_2_grid_fusion",
+        "canvas_size": [
+          1792,
+          2400
+        ],
+        "layout_canvases": [
+          [
+            1792,
+            2400
+          ]
+        ],
+        "layout_gap_units": 1,
+        "stage1_reference_scale": 4,
+        "stage1_pixel_size": [
+          4,
+          4
+        ],
+        "fusion_target_bbox": [
+          0,
+          0,
+          1792,
+          1200
+        ],
+        "fusion_reference_bbox": [
+          0,
+          1200,
+          1792,
+          2400
+        ],
+        "fusion_divider": "horizontal"
+      },
+      "supported_config_keys": [
+        "size",
+        "remove_bg_method",
+        "aspect_ratio",
+        "grid_size",
+        "target_count"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_3_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/xlarge_3_2.png?v=20260509-nobg-r2",
+      "output_size_px": 2048
+    },
+    {
+      "template_name": "无描边人物",
+      "display_name": "治愈系Q版像素小人",
+      "description": "采用大头小身体比例，最大程度的简化面部特征，仅保留基础的像素点作为眼睛和粉色的晕染作为腮红，呈现纯真、软萌的视觉感受。",
+      "labels": [
+        "pixel",
+        "character",
+        "single"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%97%A0%E6%8F%8F%E8%BE%B9%E4%BA%BA%E7%89%A9.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%97%A0%E6%8F%8F%E8%BE%B9%E4%BA%BA%E7%89%A9.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "树木",
+      "display_name": "精致像素树木",
+      "description": "聚焦于自然界的各类树木，通过复杂的纹理构建、丰富的色彩层次和细腻的光影过渡，捕捉了每种树木的独特特征。",
+      "labels": [
+        "pixel",
+        "nature",
+        "tree"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A0%91%E6%9C%A8.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A0%91%E6%9C%A8.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "树木_2",
+      "display_name": "低分辨率像素树木",
+      "description": "采用清晰的像素网格和有限但表现力丰富的调色板，通过清晰的轮廓和团簇叶片的处理，捕捉了每种树木的独特形状和颜色。",
+      "labels": [
+        "pixel",
+        "nature",
+        "tree"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A0%91%E6%9C%A8_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A0%91%E6%9C%A8_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "植物",
+      "display_name": "精致像素植物",
+      "description": "采用高度精致且具有强烈怀旧感的像素艺术风格，呈现出一种干净、分块、没有平滑过渡的质感。每个像素都各司其职，共同勾勒出植物特征，赋予图像一种独特的数字手工艺感。",
+      "labels": [
+        "pixel",
+        "nature",
+        "plant"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A4%8D%E7%89%A9.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A4%8D%E7%89%A9.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "植物_2",
+      "display_name": "低分辨率像素植物",
+      "description": "采用极简主义的低分辨率设计，每一个像素块都清晰可见，赋予了植物以块状、干净的视觉结构，避开复杂的细节，通过简单的形式捕捉植物的神韵。",
+      "labels": [
+        "pixel",
+        "nature",
+        "plant"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A4%8D%E7%89%A9_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E6%A4%8D%E7%89%A9_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "盆栽",
+      "display_name": "精致像素盆栽",
+      "description": "一系列精细复古的像素盆栽，有温馨、低饱和度色调和清晰的轮廓，可以生动的呈现各种精致的居家绿植。",
+      "labels": [
+        "pixel",
+        "nature",
+        "bonsai"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9B%86%E6%A0%BD.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9B%86%E6%A0%BD.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "盆栽_2",
+      "display_name": "低分辨率像素盆栽",
+      "description": "采用低分辨率像素美术，以柔和、温馨的低饱和度调色板，可爱的呈现各种微型盆栽。",
+      "labels": [
+        "pixel",
+        "nature",
+        "bonsai"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9B%86%E6%A0%BD_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9B%86%E6%A0%BD_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    },
+    {
+      "template_name": "矿石",
+      "display_name": "复古像素矿石",
+      "description": "由明显的像素方块拼接而成，可以展现出强烈的怀旧感，契合复古沙盒建造或经典RPG游戏中的物品栏图标设计。",
+      "labels": [
+        "pixel",
+        "resource",
+        "ore"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9F%BF%E7%9F%B3.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9F%BF%E7%9F%B3.png?v=20260509-nobg-r2",
+      "output_size_px": 64
+    },
+    {
+      "template_name": "矿石_2",
+      "display_name": "低分辨率像素矿石",
+      "description": "采用清晰的像素描边，在有限的低分辨率下生动的体现不同材质的质感，可以用于呈现游戏世界中各种宝石和矿物等。",
+      "labels": [
+        "pixel",
+        "resource",
+        "ore"
+      ],
+      "workflow_id": "pixel_gen_grid_4x4",
+      "agent_type": "sprite-packs",
+      "is_beta": false,
+      "developer_only": false,
+      "output_size": "32-64",
+      "default_params": {
+        "target_count": 8,
+        "remove_bg_method": "pixel",
+        "resolution": "1K",
+        "aspect_ratio": "1:1",
+        "temperature": 0.0
+      },
+      "supported_config_keys": [
+        "target_count",
+        "remove_bg_method",
+        "layout_canvases",
+        "layout_gap_units"
+      ],
+      "supports_direction": false,
+      "display_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9F%BF%E7%9F%B3_2.png?v=20260509-nobg-r2",
+      "preview_image_url": "https://media.meowa.ai/public/templates/gsc/%E7%9F%BF%E7%9F%B3_2.png?v=20260509-nobg-r2",
+      "output_size_px": 32
+    }
+  ]
+}
